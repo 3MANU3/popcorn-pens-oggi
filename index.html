@@ -1,0 +1,120 @@
+<!doctype html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Popcorn Pens Oggi</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday, working tool for one person on a tablet
+   IDEA a puffy-marker interview: big squishy answer buttons, competitor clips beside each question
+   PICTURE the top-5 reel wall, playing muted like a feed
+   COLOUR warm white ground, marker pink lead, puff yellow support, ink black
+   TYPE Fredoka + Inter
+   LAYOUT tablet: reel wall full width, then question cards with clips left/answers right; phone: stacked */
+:root{color-scheme:light dark;--bg:light-dark(#fffaf3,#17120f);--ink:light-dark(#1d1410,#f6efe8);--mut:light-dark(#6d5f55,#b9aca1);--card:light-dark(#ffffff,#241c17);--line:light-dark(#eadfd3,#3a2e26);--pink:#ff3d7f;--pinks:light-dark(#ffe1ec,#4a1a2c);--yel:light-dark(#ffd23f,#e0b521);--ok:light-dark(#0f8a4b,#4ade80)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;margin:0;overflow-x:clip}
+.band{padding-block:clamp(20px,3vw,40px);padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px));max-width:1240px;margin:auto}
+h1,h2,h3{font-family:Fredoka,Inter,sans-serif;line-height:1.08;letter-spacing:-.01em;margin:0}
+h1{font-size:clamp(32px,5vw,48px)}h2{font-size:26px;margin-bottom:12px}h3{font-size:20px;margin-bottom:10px}
+.sub{color:var(--mut);margin:8px 0 0}
+.wall{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:18px}
+@media(max-width:820px){.wall{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:480px){.wall{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.reel{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.reel video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;background:#000}
+.reel .m{padding:8px 10px;font-size:13px;line-height:1.35}
+.reel b{font-family:Fredoka,sans-serif;font-size:20px;color:var(--pink);display:block}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media(max-width:700px){.facts{grid-template-columns:1fr}}
+.fact{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.fact strong{display:block;font-family:Fredoka,sans-serif;font-size:18px;margin-bottom:4px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}td,th{padding:8px 6px;border-bottom:1px solid var(--line);text-align:left}td.n{white-space:nowrap;font-variant-numeric:tabular-nums}
+.hot{color:var(--pink);font-weight:600}
+.q{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;margin:16px 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:18px}
+.q.solo{grid-template-columns:1fr}
+@media(max-width:760px){.q{grid-template-columns:1fr}}
+.clips{display:flex;gap:8px;overflow-x:auto;align-content:start}
+.clips figure{margin:0;flex:0 0 auto;width:132px}
+.clips video{width:132px;aspect-ratio:9/16;object-fit:cover;border-radius:10px;background:#000;display:block}
+.clips figcaption{font-size:12px;color:var(--mut);margin-top:4px;line-height:1.3}
+.opt{display:block;width:100%;text-align:left;font:inherit;color:var(--ink);background:var(--bg);border:2px solid var(--line);border-radius:14px;padding:12px 14px;margin:8px 0;min-height:52px;cursor:pointer}
+.opt:hover{border-color:var(--pink)}
+.opt[aria-pressed=true]{background:var(--pinks);border-color:var(--pink);font-weight:600}
+.opt .tag{display:inline-block;background:var(--yel);color:#1d1410;font-size:12px;font-weight:600;border-radius:999px;padding:1px 8px;margin-left:6px}
+textarea{width:100%;min-height:64px;font:16px/1.4 Inter,sans-serif;color:var(--ink);background:var(--bg);border:2px solid var(--line);border-radius:12px;padding:10px;margin-top:6px}
+.bar{position:sticky;bottom:0;background:var(--card);border-top:1px solid var(--line);padding:12px max(4vw,16px);padding-bottom:calc(12px + env(safe-area-inset-bottom,0px));display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.bar .st{font-size:14px;color:var(--mut)}.bar .st.ok{color:var(--ok);font-weight:600}
+.send{font:600 17px Fredoka,sans-serif;background:var(--pink);color:#fff;border:0;border-radius:14px;padding:12px 22px;min-height:48px;cursor:pointer}
+.prog{font-family:Fredoka,sans-serif}
+</style></head><body>
+
+<div class="band">
+  <h1>Cosa postiamo oggi</h1>
+  <p class="sub">Popcorn pens, 03/12. 518 reel Instagram e 137 TikTok dei competitor. Tocca le risposte, poi premi "Copia risposte" in fondo e incollale nella chat.</p>
+  <div class="wall" id="wall"></div>
+</div>
+
+<div class="band">
+  <h2>Cosa hanno in comune</h2>
+  <div class="facts">
+    <div class="fact"><strong>Il text hook vince, non l'account</strong>"GIRL MOMS please don't hate me.. 🤭💕" in 4 dei 5 top (circa 34M views). Seconda famiglia: "[NEGOZIO] X Girl moms 😱".</div>
+    <div class="fact"><strong>Frame 0 = trasformazione già in corso</strong>Disegno colorato, phon acceso, vista dall'alto, mani del bimbo ai lati. Il rilievo sale entro 2,5 s. Mai un problema all'inizio.</div>
+    <div class="fact"><strong>Build-up sempre uguale</strong>0–3 s puff, 3–4,5 s mamma apre la scatola in cucina di Natale, bimbo colora, 2–3 trasformazioni veloci, dito che schiaccia + "Comment Draw".</div>
+    <div class="fact"><strong>Tutti su carta</strong>Stesse clip clonate tra account. Nessuno sui vestiti: il nostro angolo è libero.</div>
+  </div>
+  <h3 style="margin-top:22px">I nostri a confronto</h3>
+  <div class="scroll"><table>
+    <tr><th>Video</th><th>Inizio</th><th>Skip IG</th><th>IG</th><th>FB</th></tr>
+    <tr><td>Every MOM needs this</td><td>prodotto + mano che scrive</td><td class="n">28%</td><td class="n">2,1K</td><td class="n hot">77,7K</td></tr>
+    <tr><td>SEWING MOM</td><td>prodotto</td><td class="n">34%</td><td class="n">1,5K</td><td class="n">12,9K</td></tr>
+    <tr><td>J MAMA</td><td>scrive sulla felpa</td><td class="n">24,5%</td><td class="n">1,7K</td><td class="n">1,2K</td></tr>
+    <tr><td>V3 / V5 / V6 macchia</td><td>maglia sporca</td><td class="n">53–60%</td><td class="n">~150</td><td class="n">~300</td></tr>
+  </table></div>
+</div>
+
+<div class="band">
+  <h2>Le domande</h2>
+  <div id="qs"></div>
+</div>
+
+<div class="band"><textarea id="out" hidden style="min-height:220px"></textarea></div>
+<div class="bar">
+  <span class="prog" id="prog">0 / 9 risposte</span>
+  <span class="st" id="st"></span>
+  <button class="send" id="send">📋 Copia risposte</button>
+</div>
+
+<script>
+{
+const C=[["c1","13,2M","pickaro.us","MOMS please don't hate me"],["c2","9,0M","pufflypens","GIRL MOMS please don't hate me"],["c3","7,4M","doodle.puffco","GIRL MOMS please don't hate me"],["c4","7,4M","pufflypens","Walmart X Girl moms 😱"],["c5","5,0M","pufflypens","GIRL MOMS please don't hate me"]];
+const wall=document.getElementById('wall');
+wall.innerHTML=C.map((c,i)=>`<div class="reel"><video src="v/${c[0]}.mp4" muted autoplay loop playsinline preload="auto"></video><div class="m"><b>${i+1}. ${c[1]}</b>${c[2]}<br>"${c[3]}"</div></div>`).join('');
+const V=(id,cap)=>`<figure><video src="v/${id}.mp4" muted autoplay loop playsinline preload="auto"></video><figcaption>${cap}</figcaption></figure>`;
+const Q=[
+ {id:"hook",t:"1. Quale text hook oggi?",clips:V("c2","GIRL MOMS 9,0M")+V("c4","Walmart X Girl moms 7,4M")+V("c6","screen-free mom 1,9M"),o:["Split su tutti e 3: GIRL MOMS / TARGET X Girl moms / DON'T show this to a screen-free mom","Solo GIRL MOMS please don't hate me.. 🤭💕","Solo [NEGOZIO] X Girl moms 😱 (negozio nella nota)","Solo DON'T show this to a screen-free mom… 😱"]},
+ {id:"stoffa",t:"2. Vestiti o carta?",clips:V("c1","loro: carta")+V("o2","noi: felpa"),o:["Solo vestiti, con la loro formula","1 video su carta come test, il resto vestiti","Tutto su carta come loro"]},
+ {id:"clip",t:"3. Montiamo solo con le clip che abbiamo (0 crediti)?",clips:V("o1","robot")+V("o3","dino")+V("o4","macchina")+V("o5","casetta")+V("o6","negozio")+V("o7","scatola")+V("o8","squish")+V("o9","squish stella"),o:["Sì, solo clip esistenti","Sì, più 1–2 clip nuove (quali nella nota), ti chiedo i crediti prima","No, rigenera tutto"]},
+ {id:"quanti",t:"4. Quanti video e su quali account?",o:["3 hook su puffmarker.usa (IG+TikTok) + 3 su thepuffstitch (IG+FB) + V2 robot già pronto","Solo thepuffstitch","Solo puffmarker.usa","Altro (nota)"]},
+ {id:"apertura",t:"5. Il primo frame: copiamo il loro (puff già in corso) o la nostra scrittura sulla felpa?",clips:V("c3","loro: puff subito")+V("o2","nostro pinguino"),o:["Come loro: phon già acceso, rilievo che sale in 0–2 s","Mano che scrive il nome (stile J MAMA / Every MOM)","Uno e uno, per confrontarli"]},
+ {id:"macchia",t:"6. Le storie con la macchia (V3/V5/V6)?",o:["Lasciale stare, puntiamo sulla formula che funziona","Rimontale: primo frame = pennarello già sopra la macchia + phon","Ripostale uguali su un altro account"]},
+ {id:"cta",t:"7. Che parola nel CTA?",clips:V("c5","loro: Comment Draw"),o:["Comment \"PUFF\" if you want one! 🥹🎨","Comment \"NAME\" (come ora)","Comment \"Draw\" uguale a loro"]},
+ {id:"tiktok",t:"8. thepuffstitch anche su TikTok?",o:["Sì, anche TikTok","No, TikTok solo su puffmarker.usa"]},
+ {id:"musica",t:"9. Musica?",o:["Stessa rotazione di Natale (Mariah / Darlene Love / Andy Williams)","Trending audio di Instagram (quale nella nota)"]}
+];
+const R=[0,0,0,0,0,0,0,0,0];
+const qs=document.getElementById('qs');
+qs.innerHTML=Q.map(q=>`<div class="q${q.clips?'':' solo'}" data-q="${q.id}">${q.clips?`<div class="clips">${q.clips}</div>`:''}<div><h3>${q.t}</h3>${q.o.map((o,i)=>`<button class="opt" type="button" data-i="${i}" aria-pressed="false"></button>`).join('')}<textarea id="n_${q.id}" placeholder="Nota (vale come risposta)"></textarea></div></div>`).join('');
+Q.forEach(q=>{const box=qs.querySelector(`[data-q="${q.id}"]`);box.querySelectorAll('.opt').forEach((b,i)=>{b.textContent=q.o[i];if(i===0){const t=document.createElement('span');t.className='tag';t.textContent='consigliato';b.append(t)}})});
+let A={};
+try{A=JSON.parse(localStorage.getItem('pp03')||'{}')}catch(e){}
+const st=document.getElementById('st'),prog=document.getElementById('prog');
+function paint(){Q.forEach(q=>{const box=qs.querySelector(`[data-q="${q.id}"]`);box.querySelectorAll('.opt').forEach(b=>b.setAttribute('aria-pressed',A[q.id]===q.o[+b.dataset.i]?'true':'false'));const t=document.getElementById('n_'+q.id);if(document.activeElement!==t)t.value=A['n_'+q.id]||''});const n=Q.filter(q=>A[q.id]||(A['n_'+q.id]||'').trim()).length;prog.textContent=n+' / '+Q.length+' risposte'}
+function save(){try{localStorage.setItem('pp03',JSON.stringify(A))}catch(e){}paint();st.textContent='Salvato sul tablet ✓';st.className='st ok'}
+function testo(){let t='RISPOSTE POPCORN PENS 03/12\n\n';Q.forEach(q=>{t+=q.t+'\n→ '+(A[q.id]||'-')+((A['n_'+q.id]||'').trim()?'\n   nota: '+A['n_'+q.id].trim():'')+'\n\n'});return t}
+qs.addEventListener('click',e=>{const b=e.target.closest('.opt');if(!b)return;const id=b.closest('.q').dataset.q;const q=Q.find(x=>x.id===id);const v=q.o[+b.dataset.i];A[id]=A[id]===v?'':v;save()});
+qs.addEventListener('input',e=>{if(e.target.tagName==='TEXTAREA'){A[e.target.id]=e.target.value;save()}});
+document.getElementById('send').addEventListener('click',()=>{const t=testo();const out=document.getElementById('out');out.value=t;out.hidden=false;try{navigator.clipboard.writeText(t).then(()=>{st.textContent='Copiato ✓ Incollalo nella chat con Claude';st.className='st ok'},()=>{st.textContent='Seleziona il testo sotto e copialo';out.select()})}catch(e){out.select()}});
+paint();
+}
+</script>
+</body></html>
